@@ -98,6 +98,10 @@ h2.sec-title{margin:0 0 14px;font:400 28px 'Lilita One',sans-serif;color:var(--l
 .facts li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;background:var(--lime);box-shadow:3px 3px 0 var(--lime-d)}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
 .shots img{border-radius:6px;aspect-ratio:16/9;object-fit:cover;border:3px solid var(--outline)}
+.shots.gal{grid-template-columns:repeat(4,1fr)}
+.shots.gal a{display:block;transition:transform .12s}.shots.gal a:hover{transform:translateY(-3px)}
+.shots.gal img{width:100%}
+.game .ctas{display:flex;gap:12px;flex-wrap:wrap}
 
 /* community */
 .community{border-radius:8px;padding:22px 26px;display:grid;grid-template-columns:110px 1fr auto;gap:20px;align-items:center;background:linear-gradient(90deg,var(--plum),var(--purple));border:3px solid var(--lime);color:#fff}
@@ -129,6 +133,7 @@ table.fact th{color:var(--muted);font-weight:600;width:34%}
   .hero h1{font-size:46px}.page-hero h1{font-size:42px}
   .community{grid-template-columns:1fr;text-align:left}
   .community img{width:90px}
+  .shots.gal{grid-template-columns:1fr 1fr}
 }
 @media (max-width:560px){
   .wrap{padding:0 16px}
@@ -136,6 +141,6 @@ table.fact th{color:var(--muted);font-weight:600;width:34%}
   .hero h1{font-size:40px}.hero p{font-size:17px}
   .feature{grid-template-columns:80px 1fr}
   .feat h2{font-size:26px}
-  .shots{grid-template-columns:1fr 1fr}
+  .shots,.shots.gal{grid-template-columns:1fr 1fr}
   .foot a{margin:0 14px 0 0}
 }
